@@ -14,21 +14,29 @@ The repository includes:
 
 Exploratory Data Analysis & Model Benchmarking (01_eda_kmeans_ksom.py): Performs data validation, StandardScaler preprocessing, K-Means ($K=4$) clustering, KSOM hyperparameter grid experiments (lr and epochs), new customer dataset assignments (A, B, C, D), and K-Means vs. KSOM cross-tabulation.
 
+Every Figure and Graph had upload in figures file
+
 Interactive Web Recommender (app.py): A browser-based Streamlit prototype that predicts a new customer's KSOM cluster and Best Matching Unit (BMU) grid cell in real time and recommends tailored HidupSihat Malaysia wellness programmes.
 
 Desktop GUI Prototype (ksom_gui.py): A local Tkinter desktop interface mirroring the recommendation pipeline.
 
 🌐 Live Web Application
 
-Streamlit Community Cloud: [Insert your deployed .streamlit.app URL here]
+Streamlit Community Cloud: [https://stink3014-hidup-sihat-ksom304850-6vdpkzabc3olf3ub85ms3x.streamlit.app/]
 
 📂 Repository Structure
 
 stink3014-hidup-sihat-ksom_304850/
 ├── data/
 │   └── STINK3014_Assignment02_Customer_Lifestyle.csv   # 500 member records (8 features)
-├── outputs/
-│   └── figures/                                      # Generated EDA & clustering plots
+├── figures/
+|   └── correlation_heatmap.png                         ## Generated EDA & clustering plots (Graph & Figures)
+|   ├── kmeans_clusters_profile.png
+|   ├── kmeans_elbow_silhouette.png
+|   ├── kmeans_vs_ksom_crosstab.png
+|   ├── ksom_grid_qe_te.png
+|   ├── ksom_map_and_hits.png
+|   ├── ksom_neuron_clustering_k.png
 ├── 01_eda_kmeans_ksom.py                             # Main EDA, K-Means & KSOM training script
 ├── app.py                                            # Streamlit web GUI application
 ├── ksom_gui.py                                       # Local Tkinter desktop GUI application
